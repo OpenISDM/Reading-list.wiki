@@ -7,6 +7,4 @@
 6.  [BlueZ](http://www.bluez.org/qualification/)-- Official Linux Bluetooth protocol stack
 7.  [PyblueZ](http://karulis.github.io/pybluez/)-- Python extension module allowing access to system Bluetooth resources.
 8.  [Impact of multiple inquirers on the Bluetooth discovery process](https://www.google.com.tw/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwieoaPIuq3JAhUBNZQKHXMPAbQQFggdMAA&url=http%3A%2F%2Fessay.utwente.nl%2F59681%2F&usg=AFQjCNEx3HhmBk-tKpwhCaioLsjyoDActg&sig2=Jx07bXE7gpfd1cxJG_BsrA)
-9.  [Analysis of Bluetooth Device Discovery and Some Speedup Mechanisms](file:///Users/JanSu/Desktop/Bluetooth%20pdf/Bluetooth%20pdf/Analysis%20of%20Bluetooth%20Device%20Discovery%20and%20Some%20Speedup%20Mechanisms)
-
-***
+9.  [Analysis of Bluetooth Device Discovery and Some Speedup Mechanisms](https://www.google.com.tw/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwiixbeDraHKAhXMFJQKHaMuBv4QFggfMAA&url=http%3A%2F%2Fciteseerx.ist.psu.edu%2Fviewdoc%2Fdownload%3Fdoi%3D10.1.1.100.5449%26rep%3Drep1%26type%3Dpdf&usg=AFQjCNFsswAbEpB9Z7sJoBkRNMZV76ggRg&sig2=rpZvRYPG7ANtTOZw4hiDFQ)
