@@ -1,0 +1,12 @@
+## 2015_11_Bluetooth Discovery/Scan/inquiry Devices Notes
+1.  [Bluetooth Inquiry Time Characterization and Selection](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?tp=&arnumber=1661527&url=http%3A%2F%2Fieeexplore.ieee.org%2Fiel5%2F7755%2F34763%2F01661527)-- This paper has mentioned the “inquiry time for a Bluetooth-enabled device that follows v1.1 of the Bluetooth specification and uses the default 11.25 ms inquiry scan window that opens every 1.28 s.”
+2.  [Rapid Heterogeneous Connection Establishment: Accelerating Bluetooth Inquiry Using IrDA](https://faculty.cs.byu.edu/~knutson/publications/IrDA_Assisted_BT_Discovery.pdf)-- This paper shows that IrDA-assisted Bluetooth connection establishment is up to four times faster than the normal Bluetooth connection establishment procedure.
+3.  [ How long does it take to scan for Bluetooth devices in range of an iPhone?](http://stackoverflow.com/questions/837644/how-long-does-it-take-to-scan-for-bluetooth-devices-in-range-of-an-iphone)-- This forum’s answer has mentioned “To get at least 1 response from a Bluetooth device that is in a low power mode takes 1.28 seconds, so inquiry time is in multiples of that period up to a maximum of 61.44 seconds (48 periods), so the time range is 1 (1.28 seconds) to 48 (61.44 seconds).”
+4.  [Implementation of Broadcasting System Using Bluetooth ](http://ijltet.org/wp-content/uploads/2013/04/41.pdf)-- I and Jake are using BlueZ C libraries to implement Object-Push feature of Lbeacon. And this paper has mentioned “This system uses Blue Z protocol stack and object exchange(OBEX) were utilized to complete multipoint transmission.” We can have a look.
+5.  [hcitool](http://linuxcommand.org/man_pages/hcitool1.html)-- A tool of configure Bluetooth connections – I use it to study the Bluetooth connection.
+6.  [BlueZ](http://www.bluez.org/qualification/)-- Official Linux Bluetooth protocol stack
+7.  [PyblueZ](http://karulis.github.io/pybluez/)-- Python extension module allowing access to system Bluetooth resources.
+8.  [Impact of multiple inquirers on the Bluetooth discovery process](https://www.google.com.tw/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwieoaPIuq3JAhUBNZQKHXMPAbQQFggdMAA&url=http%3A%2F%2Fessay.utwente.nl%2F59681%2F&usg=AFQjCNEx3HhmBk-tKpwhCaioLsjyoDActg&sig2=Jx07bXE7gpfd1cxJG_BsrA)
+9.  [Analysis of Bluetooth Device Discovery and Some Speedup Mechanisms](file:///Users/JanSu/Desktop/Bluetooth%20pdf/Bluetooth%20pdf/Analysis%20of%20Bluetooth%20Device%20Discovery%20and%20Some%20Speedup%20Mechanisms)
+
+***
