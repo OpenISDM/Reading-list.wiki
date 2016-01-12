@@ -10,4 +10,4 @@
 * [.NET Rehosted Workflow Designer](https://orosandrei.github.io/Rehosted-Workflow-Designer/) <sup>1</sup>
 
 #### Comments
-1. A rehosted workflow designer for design a new workflow
+1. A rehosted workflow designer tool for designing a new workflow
