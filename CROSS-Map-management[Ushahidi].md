@@ -13,9 +13,27 @@ Map Management is a module which in the CROSS. We use Ushahidi as our Map Manage
 5. Can show Volunteer's route [MUST]
 6. Can show and distinguish many process and many volunteer
 7. Can real time show volunteer's coordination [MUST]
+8. Can connect with other modules which CROSS.
+
+#####Develop
+ Step 1. Install Platform.API 
+
+ Step 2. Install Platform Client
+
+ Step 3. Create a new branch
+
+ Step 4. Push to OpenIDSM
+
+ Step 5. Pull&Request to Ushahidi
+ 
 
 #####Reference
 * [Platform V3 API](https://github.com/ushahidi/platform)
 * [Platform Client](https://github.com/ushahidi/platform-client)
 * [Platform pattern library](https://github.com/ushahidi/platform-pattern-library)
-
+* [Crowdsourcing support system for disaster surveillance and response(CROSS)](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6398817&tag=1)
+* [LeafletMap Doc](http://leafletjs.com/)
+* [Ushahidi Forums](https://forums.ushahidi.com/)
+* [Ushahidi v3.x - Developer Guide](https://wiki.ushahidi.com/display/WIKI/Ushahidi+v3.x+-+Developer+Guide)
+* [Develop branch by Jim(Platform.API)](https://github.com/OpenISDM/platform/tree/develop_Jim)
+* [Develop branch by Jim(Platform Client)](https://github.com/OpenISDM/platform-client/tree/develop_jim)
