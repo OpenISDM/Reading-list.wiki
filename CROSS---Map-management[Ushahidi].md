@@ -22,9 +22,11 @@ Map Management is a module which in the CROSS. We use Ushahidi as our Map Manage
 
  Step 3. Create a new branch
 
- Step 4. Push to OpenIDSM
+ Step 4. Develop
 
- Step 5. Pull&Request to Ushahidi
+ Step 5. Push to OpenIDSM
+
+ Step 6. Pull&Request to Ushahidi
  
 
 #####Reference
