@@ -39,7 +39,16 @@ _platform-client/app/common/services/map.js_: Develop any about leaflet map func
 
 * getAngularScopeParams: Map will watch this function after get initial Scope. You can config your map default location here.
 
+_platform-client/server/js folder_: bundle.js which is dynamic generated from all js file in app. Hence, don't touch it.
+
+* If you want to know hot is it work: In index.html line 115.
+
+
 #####Note[platform]
+
+_platform/application/classes/Ushahidi/Formatter/Post/GeoJSONCollection.php_: Can define popup information in properties.
+
+
 
 
 #####Reference
@@ -52,3 +61,4 @@ _platform-client/app/common/services/map.js_: Develop any about leaflet map func
 * [Ushahidi v3.x - Developer Guide](https://wiki.ushahidi.com/display/WIKI/Ushahidi+v3.x+-+Developer+Guide)
 * [Develop branch by Jim(Platform.API)](https://github.com/OpenISDM/platform/tree/develop_Jim)
 * [Develop branch by Jim(Platform Client)](https://github.com/OpenISDM/platform-client/tree/develop_jim)
+* [MySQLWorkbench: Can watch Ushahidi's database](https://www.mysql.com/products/workbench/)
