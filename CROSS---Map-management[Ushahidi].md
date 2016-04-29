@@ -29,6 +29,19 @@ Map Management is a module which in the CROSS. We use Ushahidi as our Map Manage
  Step 6. Pull&Request to Ushahidi
  
 
+#####Note[platform-client]
+
+Hack in JS -> platform-client/app   ;   Hack in Html -> platform-client/server/www/templates
+
+_platform-client/app/common/services/map.js_: Develop any about leaflet map function in this file.
+
+* geojsonLayerOptions: Can show information when toggle popup -> data API were from backend file(GeoJSONCollection.php)
+
+* getAngularScopeParams: Map will watch this function after get initial Scope. You can config your map default location here.
+
+#####Note[platform]
+
+
 #####Reference
 * [Platform V3 API](https://github.com/ushahidi/platform)
 * [Platform Client](https://github.com/ushahidi/platform-client)
