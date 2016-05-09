@@ -6,14 +6,13 @@ Map Management is a module which in the CROSS. We use Ushahidi as our Map Manage
 2. Contribute our branch back to Ushahidi_org.
 
 #####Function Require:
-1. Toggle can show process name
-2. Can choose the process name When POST [MUST]
-3. Can change toggle's layout 
-4. Can distinguish report toggle with unreported toggle
-5. Can show Volunteer's route [MUST]
-6. Can show and distinguish many process and many volunteer
-7. Can real time show volunteer's coordination [MUST]
-8. Can connect with other modules which CROSS.
+1. Can show process name in popup windows [Done 2016/5/10]
+1. Can change marker style 
+1. Can distinguish report marker with unreported marker
+1. Can show and distinguish many process and many volunteer
+1. Can show volunteer's route
+1. Can real time show volunteer's coordination
+
 
 #####Develop
  Step 1. Install Platform.API 
