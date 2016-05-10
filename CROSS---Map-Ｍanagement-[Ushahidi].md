@@ -5,7 +5,7 @@ Map Management is a module which in the CROSS. We use Ushahidi as our Map Manage
 1. Hack in Ushahidi platform, and add some functions which are required by us.
 2. Contribute our branch back to Ushahidi_org.
 
-#####Function Require:
+#####Requirement:
 1. Can show process name in popup windows [Done 2016/5/10]
 1. Can change marker style 
 1. Can distinguish report marker with unreported marker
