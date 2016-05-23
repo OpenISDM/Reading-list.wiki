@@ -8,10 +8,9 @@ Map Management is a module which in the CROSS. We use Ushahidi as our Map Manage
 #####Requirement:
 1. Can show process name in popup windows [Done 2016/5/10]
 1. Can change marker style 
-1. Can distinguish report marker with unreported marker
-1. Can show and distinguish many process and many volunteer
-1. Can show volunteer's route
-1. Can real time show volunteer's coordination
+1. Can show and distinguish processes and volunteers
+1. Can show volunteers' routes
+1. Can real-time show volunteers' coordinations
 
 
 #####Develop
