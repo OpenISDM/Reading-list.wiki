@@ -11,6 +11,7 @@ Map Management is a module which in the CROSS. We use Ushahidi as our Map Manage
 1. Can show and distinguish processes and volunteers
 1. Can show volunteers' routes
 1. Can real-time show volunteers' coordinations
+1. Display input data from previous component in CROSS
 
 
 #####Develop
